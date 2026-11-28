@@ -1,25 +1,44 @@
-# OAlginator
+<p align="center">
+  <img src="src/icon.png" width="96" alt="OAlginator icon">
+</p>
 
-A browser extension that adds Mateo O.Algo portraits to the bottom center of YouTube thumbnails and overlays cutouts on other web images. Runs on all supported websites by default. Use the toolbar popup to turn it off, switch to My websites and add specific domains, adjust the YouTube portrait height and other image size separately, or import your own transparent images.
+<h1 align="center">OAlginator</h1>
 
-## Install from source
+<p align="center"><strong>Put Mateo O.Algo on your YouTube feed and all over the web.</strong></p>
+<p align="center">Chrome · Brave · Firefox 140+</p>
 
-Run `npm run build` with Node.js 20 or newer. The build needs no npm packages.
+<p align="center">
+  <img src="src/stickers/001.webp" width="145" alt="Mateo sticker from the included pack">
+  <img src="src/stickers/040.webp" width="145" alt="Another Mateo sticker">
+  <img src="src/stickers/100.webp" width="145" alt="A third Mateo sticker">
+</p>
 
-- **Chrome** — Visit `chrome://extensions`, enable Developer mode, click **Load unpacked**, and select `dist/chromium`.
-- **Brave** — Visit `brave://extensions` and follow the same steps.
-- **Firefox 140+** — Visit `about:debugging#/runtime/this-firefox`, choose **Load Temporary Add-on**, and select `dist/firefox/manifest.json`. Temporary add-ons expire when Firefox closes. Permanent installation on standard Firefox requires a Mozilla-signed build.
+## What it does
 
-Reload tabs that were open before installation.
+- **YouTube:** Mateo pops up at the bottom center of thumbnails, including new thumbnails as you scroll.
+- **Other websites:** Transparent cutouts appear over supported images while keeping links clickable and the page layout intact.
+- **Your feed, your rules:** Use the toolbar popup to pause overlays, limit them to **My websites**, or size YouTube portraits and other overlays separately.
+- **Bring your own cutouts:** Start with 108 included stickers spanning reaction faces, costumes, the Jupiter Incident, and LARP. Import up to 120 more within a combined 4 MB limit.
 
-## Stickers
+## Install
 
-The included pack contains 108 photorealistic Mateo cutouts generated from the supplied reference photo, including everyday reactions, costume and hobby poses, chaotic keys poses, and Jupiter Incident astronaut scenes, including cameos, plus four LARP portraits. Each WebP has a transparent background. You can import up to 120 more from the popup, within a 4 MB combined storage limit. Imported files keep existing transparency.
+Extract the ZIP for your browser from the release, or build both versions from source with Node.js 20 or newer. The build has zero npm dependencies.
+
+```sh
+npm run build
+```
+
+| Browser | Load the extension |
+| --- | --- |
+| Chrome / Brave | Open `chrome://extensions` or `brave://extensions`. Enable **Developer mode**, click **Load unpacked**, and select the extracted folder or `dist/chromium`. |
+| Firefox 140+ | Open `about:debugging#/runtime/this-firefox`. Click **Load Temporary Add-on** and select `manifest.json` in the extracted folder or `dist/firefox`. |
+
+Reload any tabs you already had open, then click OAlginator in the toolbar to adjust it. Firefox removes temporary add-ons when it closes. Permanent installation in standard Firefox requires a Mozilla-signed build.
 
 ## Website access
 
-OAlginator requests access to HTTP and HTTPS pages so its all-websites mode and website list can update in open tabs. It draws overlays on visible HTML images and YouTube thumbnail containers while preserving links, clicks, and layout. Browser-restricted pages, general CSS backgrounds, and images inside closed shadow roots are outside its coverage. Settings and imports stay in local browser storage. The extension makes no requests to an external service.
+OAlginator runs on HTTP and HTTPS pages to find images and apply your website settings. Settings and imported stickers stay in local browser storage. The extension makes no requests to an external service. Browser-restricted pages, general CSS backgrounds, and images inside closed shadow roots are outside its coverage.
 
 ## Development
 
-Run `npm test` for site matching and asset checks. The GitHub Actions workflow runs these checks and publishes Chromium and Firefox build folders as workflow artifacts.
+Run `npm test` to check site matching and bundled assets. GitHub Actions tests and builds both browser versions.
