@@ -1,0 +1,8 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>OAlginator</title><link rel="stylesheet" href="popup.css"><script defer src="settings.js"></script><script defer src="popup.js"></script></head>
+<body><header><img src="stickers/001.webp" alt=""><div><h1>OAlginator</h1><p>Mateo on your images.</p></div><input id="enabled" type="checkbox" role="switch" aria-label="Enable overlays"></header>
+<main><label class="field">Show stickers on<select id="mode"><option value="sites">My websites</option><option value="all">All websites</option></select></label>
+<section id="site-settings"><form id="add-site"><label for="site">Website</label><div class="row"><input id="site" placeholder="example.com" required><button>Add</button></div></form><button id="current" type="button">Add current website</button><ul id="sites" aria-label="Enabled websites"></ul></section>
+<label class="field" for="size">Other image portrait height <output id="size-value"></output><input type="range" id="size" min="15" max="115"></label>
+<label class="field" for="thumbnail-size">YouTube portrait height <output id="thumbnail-size-value"></output><input type="range" id="thumbnail-size" min="25" max="100"></label>
+<section class="custom"><label class="file">Import transparent stickers<input id="files" type="file" multiple accept="image/png,image/webp,image/gif,image/avif,image/jpeg"></label><div class="row"><span id="count"></span><button id="clear" type="button">Clear imports</button></div></section>
+<p id="status" role="status"></p></main></body></html>

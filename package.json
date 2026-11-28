@@ -1,0 +1,1 @@
+{"name":"oalginator","version":"1.0.13","private":true,"scripts":{"build":"node scripts/build.mjs","test":"node --test"}}
